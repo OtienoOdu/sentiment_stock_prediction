@@ -62,4 +62,4 @@ Feel free to use and adapt this code for learning and experimentation. No explic
 
 ## Contact
 
-For questions about the code, open an issue or contact the repository owner.
+For questions about the code, open an issue or contact me.
